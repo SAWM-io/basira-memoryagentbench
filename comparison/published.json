@@ -1,0 +1,44 @@
+{
+  "note": "Published by each team about its own system on the 14 sources of the paper's Table 3 (2,071 questions). Copied on 30 December 2026. Not run or checked by us.",
+  "systems": [
+    {
+      "system": "Omega Memory",
+      "reader": "claude-opus-5-6",
+      "source": "https://github.com/HUST-AI-HYZ/MemoryAgentBench/issues/29#issuecomment-8153338973",
+      "groups": {
+        "accurate_retrieval": 94.88,
+        "test_time_learning": 55.07,
+        "long_range_understanding": 70.25,
+        "conflict_resolution": 73.5,
+        "overall": 73.43
+      },
+      "scoring": "DetectiveQA on the answer field, ICL without the label: prefix. Omega's own headline accepts only valid JSON for DetectiveQA: 69.54 in long-range understanding and 73.25 overall."
+    },
+    {
+      "system": "Maqai S1",
+      "reader": "not disclosed",
+      "source": "https://github.com/HUST-AI-HYZ/MemoryAgentBench/issues/31",
+      "groups": {
+        "accurate_retrieval": 89.1,
+        "test_time_learning": 52.2,
+        "long_range_understanding": 55.2,
+        "conflict_resolution": 68.5,
+        "overall": 66.2
+      },
+      "scoring": "DetectiveQA on the answer field, ICL without the label: prefix."
+    },
+    {
+      "system": "LongMemOS",
+      "reader": "deepseek-v4.1-flash-1017",
+      "source": "https://github.com/HUST-AI-HYZ/MemoryAgentBench/issues/26",
+      "groups": {
+        "accurate_retrieval": null,
+        "test_time_learning": null,
+        "long_range_understanding": null,
+        "conflict_resolution": 50.5,
+        "overall": 63.64
+      },
+      "scoring": "Overall with recall@5 for recommendations. The other group averages are not published in this form."
+    }
+  ]
+}
